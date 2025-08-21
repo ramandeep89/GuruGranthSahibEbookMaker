@@ -1,0 +1,51 @@
+.ikonkar {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.title-en {
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.ang-title {
+    font-size: 2rem;
+    margin-bottom: 0;
+    margin-top: 1.5rem;
+    text-align: center;
+}
+
+.ang-title-en {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    margin-top: 0;
+    text-align: center;
+    font-weight: normal;
+}
+
+.verse-div {
+    margin-bottom: 2rem;
+}
+
+.verse {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0;
+}
+
+.translation {
+    font-size: .9rem;
+    font-weight: lighter;
+    margin-bottom: 0;
+}
